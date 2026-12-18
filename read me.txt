@@ -1,0 +1,14 @@
+ Earth–Moon Circular Restricted Three-Body Problem (CR3BP)
+
+Numerical simulation of spacecraft motion in the Earth–Moon system using the Circular Restricted Three-Body Problem (CR3BP).
+
+The simulation implements the equations of motion in a normalized rotating reference frame, considering the gravitational effects of both the Earth and the Moon.
+
+**Main features:**
+- Implementation of the normalized CR3BP equations of motion.
+- Earth–Moon gravitational interaction.
+- Numerical integration using MATLAB `ode45`.
+- Three-dimensional spacecraft trajectory visualization.
+- Analysis of spacecraft motion in the rotating reference frame.
+
+**Programming Language:** MATLAB
